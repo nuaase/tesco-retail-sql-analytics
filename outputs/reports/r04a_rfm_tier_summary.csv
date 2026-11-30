@@ -1,0 +1,6 @@
+rfm_tier,customers,pct_customers,net_revenue,pct_revenue,avg_recency_days,avg_orders,revenue_per_customer
+Champions,1463,25.0,11471185.48,70.1,21.0,15.6,7840.86
+Loyal Core,1216,20.8,2406869.47,14.7,78.0,5.4,1979.33
+At-Risk High Value,889,15.2,1584147.5,9.7,372.0,4.8,1781.94
+Emerging,831,14.2,438765.39,2.7,64.0,1.4,528.0
+Hibernating,1453,24.8,459030.98,2.8,458.0,1.2,315.92

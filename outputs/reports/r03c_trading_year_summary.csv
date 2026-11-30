@@ -1,0 +1,3 @@
+trading_year,net_revenue,orders,active_customers,abv,upt,cancellation_rate_pct,net_revenue_yoy_pct,orders_yoy_pct,abv_yoy_pct
+TY2010,9156080.9,19743,4239,475.95,285.0,2.56,,,
+TY2011,9330918.6,18957,4293,508.14,276.9,3.13,1.9,-4.0,6.8

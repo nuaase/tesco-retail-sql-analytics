@@ -1,0 +1,10 @@
+check_id,audit_class,treatment,rows_affected,pct_of_rows,value_gbp,pct_of_gross_gbp
+DQ02,DQ02_SHEET_OVERLAP,Quarantined,22523,2.11,377488.45,1.922
+DQ03,DQ03_EXACT_DUPLICATE,Quarantined (first copy kept),11812,1.107,54228.42,0.276
+DQ04,DQ04_ACCOUNTING_ADJUSTMENT,Quarantined,6,0.001,-147614.08,-0.751
+DQ05,DQ05_NON_MERCHANDISE,Quarantined,5794,0.543,75748.71,0.386
+DQ06,DQ06_STOCK_ADJUSTMENT,Quarantined,3392,0.318,0.0,0.0
+DQ07,DQ07_ZERO_PRICE,Quarantined,2572,0.241,0.0,0.0
+L1,LOADED_CANCELLATION,Loaded as Cancellation (negative revenue),17915,1.678,-716462.57,-3.647
+L2,LOADED_SALE_GUEST,"Loaded as Sale, customer_key 0 (unattributed)",226761,21.245,2575278.9,13.11
+L3,LOADED_SALE,Loaded as Sale,776596,72.758,17068582.74,86.89

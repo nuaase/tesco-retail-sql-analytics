@@ -1,0 +1,9 @@
+metric,value,pct_of_reference
+Staged source rows,1067371,
+Rows loaded to fact_sales,1021272,95.68
+Rows quarantined (DQ01-DQ08),46099,4.32
+Duplicate value removed £ (DQ02 overlap + DQ03 duplicates),431716.87,2.2
+Gross merchandise sales £,19643861.64,100.0
+Cancellation leakage £,716462.57,3.65
+Audited net revenue £,18927399.07,96.35
+Net revenue from guest (unattributed) checkouts £,2568806.36,13.57

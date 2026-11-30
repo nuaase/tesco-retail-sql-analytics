@@ -1,0 +1,4 @@
+at_risk_customers,avg_days_since_last_order,annualised_value_at_risk,win_back_rate,est_annual_recovery_gbp
+889,372.0,959546.01,10%,95954.6
+889,372.0,959546.01,20%,191909.2
+889,372.0,959546.01,30%,287863.8

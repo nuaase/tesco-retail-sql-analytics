@@ -1,0 +1,36 @@
+[05:26:34] pipeline run 20261130_052634_07e023
+[05:26:38] staged 1,067,371 rows -> stg_online_retail (3.0s)
+[05:26:38] cleaning audit
+[05:26:45]   r02_cleaning_audit                            9 rows    0.0s
+[05:26:45]   DQ00 PASS        0 rows ( 0.000%)  Load is not empty
+[05:26:45]   DQ01 PASS        0 rows ( 0.000%)  Mandatory fields present and parseable
+[05:26:45]   DQ02 INFO   22,523 rows ( 2.110%)  No overlap between source sheets (known: 1-9 Dec 2010)
+[05:26:45]   DQ03 FAIL   11,812 rows ( 1.107%)  No exact duplicate lines within a sheet
+[05:26:45]   DQ04 INFO        6 rows ( 0.001%)  Accounting adjustments kept out of trading
+[05:26:45]   DQ05 INFO    5,794 rows ( 0.543%)  Non-merchandise codes kept out of trading
+[05:26:45]   DQ06 WARN    3,392 rows ( 0.318%)  No negative quantity outside cancellations
+[05:26:45]   DQ07 WARN    2,572 rows ( 0.241%)  Unit price > 0
+[05:26:45]   DQ08 PASS        0 rows ( 0.000%)  Cancellation lines carry negative quantity
+[05:26:56]   r02b_load_reconciliation                      1 rows    0.1s
+[05:26:56]   DQ09 PASS        0 rows ( 0.000%)  Row and value reconciliation (staged = loaded + quarantined)
+[05:26:56]   DQ10 PASS        0 rows ( 0.000%)  Every fact row joins to date, customer and product dimensions
+[05:26:56] star schema loaded (11.0s): staged=1,067,371 loaded=1,021,272 quarantined=46,099 unexplained_rows=0 unexplained_gbp=0.00
+[05:26:56] running reports
+[05:26:57]   r03a_monthly_kpis                            25 rows    1.2s
+[05:26:58]   r03b_quarterly_kpis                           9 rows    0.9s
+[05:26:58]   r03c_trading_year_summary                     2 rows    0.8s
+[05:26:59]   r03d_revenue_audit_headline                   8 rows    0.3s
+[05:26:59]   r03e_country_variance                        43 rows    0.5s
+[05:27:00]   r04a_rfm_tier_summary                         5 rows    0.0s
+[05:27:00]   r04b_rfm_score_grid                          25 rows    0.0s
+[05:27:00]   r04c_customer_pareto                          4 rows    0.0s
+[05:27:00]   r04d_at_risk_recovery                         3 rows    0.0s
+[05:27:00]   r04e_at_risk_target_list                    100 rows    0.0s
+[05:27:01]   r05a_cohort_retention_matrix                 24 rows    0.0s
+[05:27:01]   r05b_cohort_retention_long                  234 rows    0.0s
+[05:27:01]   r05c_retention_dropoff                        1 rows    0.0s
+[05:27:13]   r06a_basket_affinity_rules                 4188 rows    0.0s
+[05:27:13]   r06b_top_bundles                              5 rows    0.1s
+[05:27:14] Excel report pack written -> outputs/monthly_report_pack.xlsx
+[05:27:16] executive summary written -> outputs/executive_summary.md
+[05:27:16] done in 42.7s
